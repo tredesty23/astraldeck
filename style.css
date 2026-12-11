@@ -1,0 +1,8 @@
+:root{color-scheme:light dark;--bg:#f7f3ec;--fg:#1b2230;--muted:#5b6474;--accent:#1d6f7a}
+@media (prefers-color-scheme:dark){:root{--bg:#070b16;--fg:#e9edf5;--muted:#9aa4b6;--accent:#f0c36a}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 24px 80px}
+h1{font-family:"New York",Georgia,serif;font-size:40px;line-height:1.15;margin:0 0 8px}
+h2{font-size:19px;margin:36px 0 8px}
+p,li{color:var(--fg)}.muted{color:var(--muted)}
+a{color:var(--accent)}nav{margin-bottom:40px;font-size:15px}nav a{margin-right:18px}
